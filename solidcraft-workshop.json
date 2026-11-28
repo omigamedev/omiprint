@@ -6,7 +6,7 @@
   "version": "0.51.0",
   "licence": "MIT",
   "min_app_version": "0.51.0",
-  "summary": "3D-printing tools: a printer profile with test pieces, a support check that says how to fix what would need support, screw holes and threaded inserts, and splitting parts too big for the bed.",
+  "summary": "3D-printing tools: a printer profile with test pieces, a support check with fixes, screw holes and threaded inserts, and splitting parts to fit the bed.",
   "category": "generators",
   "tags": [
     "3d-printing",
